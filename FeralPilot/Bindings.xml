@@ -1,0 +1,17 @@
+<Bindings>
+  <Binding name="FERALPILOT_PANEL" header="FERALPILOT" category="ADDONS">FeralPilotToggle()</Binding>
+  <Binding name="CLICK FeralPilot_cat:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_prowl:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_attack:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_attack:RightButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_chain:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_chain:RightButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_rake:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_claw:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_shred:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_rip:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_bite:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_rejuv:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_regrowth:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK FeralPilot_touch:LeftButton" category="ADDONS"/>
+</Bindings>

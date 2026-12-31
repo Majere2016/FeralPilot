@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: FeralPilot | 野德领航
+## Notes: Feral druid travel cues and player-operated combat controls. /fp
+## Notes-zhCN: 猫德跑图、危险提醒、自动攻击与手动连招。/fp
+## Version: 0.1.0-beta.1
+## OptionalDeps: DeckAtlas, BattleLens
+## SavedVariablesPerCharacter: FeralPilotDB
+
+Actions.lua
+Nav.lua
+Combat.lua
+Panel.lua
+Main.lua
